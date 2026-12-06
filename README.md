@@ -10,3 +10,7 @@ textContent, форма мен JSON құрылымын тексеру, HTTP жә
 GitHub-та public soozh2 репозиторийін құрыңыз. Буманың ішіндегі барлық файлдарды жүктеп, Add REST API integration commit жасаңыз. Тест нәтижелерін README-ге қосып, Document test results commit жасаңыз. Settings → Pages → Deploy from a branch → main → /(root) → Save. Берілген сілтемені ашып, навигация мен API жұмысын тексеріңіз.
 ## Тестілеу
 GET, POST, loading, offline, 404, бос жауап, резерв, сүзгі, қауіпсіз мәтін, Console, мобильді нұсқа және жарияланған нұсқа тексеріледі.
+## GitHub Pages
+
+Жобаның жариялану мекенжайы:
+https://ranokengess.github.io/soozh2/
